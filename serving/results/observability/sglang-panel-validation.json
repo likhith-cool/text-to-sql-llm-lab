@@ -1,0 +1,559 @@
+[
+  {
+    "panel": "Requests/s",
+    "expression": "sum by (engine) (rate(llmlab_client_requests_total{engine=~\"sglang\"}[30s]))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "sglang"
+            },
+            "value": [
+              1797803778.025,
+              "0.45232261904761906"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "Running requests",
+    "expression": "llmlab:running{engine=~\"sglang\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab:running",
+              "engine": "sglang"
+            },
+            "value": [
+              1797803778.028,
+              "1"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "Waiting requests",
+    "expression": "llmlab:waiting{engine=~\"sglang\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab:waiting",
+              "engine": "sglang"
+            },
+            "value": [
+              1797803778.03,
+              "0"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "Prompt tokens/s",
+    "expression": "llmlab:prompt_tokens_per_second{engine=~\"sglang\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab:prompt_tokens_per_second",
+              "engine": "sglang"
+            },
+            "value": [
+              1797803778.033,
+              "186.15123484848488"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "Generated tokens/s",
+    "expression": "llmlab:generated_tokens_per_second{engine=~\"sglang\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab:generated_tokens_per_second",
+              "engine": "sglang"
+            },
+            "value": [
+              1797803778.036,
+              "17.43200757575758"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "TTFT p50 (s)",
+    "expression": "histogram_quantile(0.5, sum by (engine, le) (llmlab:ttft_seconds_bucket{engine=~\"sglang\"}))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "sglang"
+            },
+            "value": [
+              1797803778.038,
+              "0.1505550518973524"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "TTFT p95 (s)",
+    "expression": "histogram_quantile(0.95, sum by (engine, le) (llmlab:ttft_seconds_bucket{engine=~\"sglang\"}))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "sglang"
+            },
+            "value": [
+              1797803778.044,
+              "0.5149999999999999"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "TTFT p99 (s)",
+    "expression": "histogram_quantile(0.99, sum by (engine, le) (llmlab:ttft_seconds_bucket{engine=~\"sglang\"}))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "sglang"
+            },
+            "value": [
+              1797803778.047,
+              "0.5830000000000001"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "ITL p50 (s)",
+    "expression": "histogram_quantile(0.5, sum by (engine, le) (llmlab:itl_seconds_bucket{engine=~\"sglang\"}))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "sglang"
+            },
+            "value": [
+              1797803778.049,
+              "0.036193136536662396"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "ITL p95 (s)",
+    "expression": "histogram_quantile(0.95, sum by (engine, le) (llmlab:itl_seconds_bucket{engine=~\"sglang\"}))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "sglang"
+            },
+            "value": [
+              1797803778.053,
+              "0.07729978076525341"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "E2E p50 (s)",
+    "expression": "histogram_quantile(0.5, sum by (engine, le) (llmlab:e2e_seconds_bucket{engine=~\"sglang\"}))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "sglang"
+            },
+            "value": [
+              1797803778.055,
+              "1.3571428571428572"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "E2E p95 (s)",
+    "expression": "histogram_quantile(0.95, sum by (engine, le) (llmlab:e2e_seconds_bucket{engine=~\"sglang\"}))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "sglang"
+            },
+            "value": [
+              1797803778.057,
+              "3.499999999999999"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "E2E p99 (s)",
+    "expression": "histogram_quantile(0.99, sum by (engine, le) (llmlab:e2e_seconds_bucket{engine=~\"sglang\"}))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "sglang"
+            },
+            "value": [
+              1797803778.06,
+              "3.9000000000000004"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "KV cache usage %",
+    "expression": "100 * llmlab:kv_fraction{engine=~\"sglang\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "sglang"
+            },
+            "value": [
+              1797803778.064,
+              "5"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "Prefix cache hit rate %",
+    "expression": "100 * llmlab:prefix_hit_fraction{engine=~\"sglang\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "sglang"
+            },
+            "value": [
+              1797803778.067,
+              "94.4649446494465"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "GPU utilization %",
+    "expression": "llmlab_gpu_gpu_utilization_percent{engine=~\"sglang\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab_gpu_gpu_utilization_percent",
+              "engine": "sglang",
+              "instance": "gpu-exporter:9835",
+              "job": "gpu"
+            },
+            "value": [
+              1797803778.071,
+              "46"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "GPU memory MiB",
+    "expression": "llmlab_gpu_memory_used_mib{engine=~\"sglang\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab_gpu_memory_used_mib",
+              "engine": "sglang",
+              "instance": "gpu-exporter:9835",
+              "job": "gpu"
+            },
+            "value": [
+              1797803778.094,
+              "7703.09765625"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "GPU power W",
+    "expression": "llmlab_gpu_power_watts{engine=~\"sglang\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab_gpu_power_watts",
+              "engine": "sglang",
+              "instance": "gpu-exporter:9835",
+              "job": "gpu"
+            },
+            "value": [
+              1797803778.126,
+              "49.872"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "GPU temperature °C",
+    "expression": "llmlab_gpu_temperature_c{engine=~\"sglang\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab_gpu_temperature_c",
+              "engine": "sglang",
+              "instance": "gpu-exporter:9835",
+              "job": "gpu"
+            },
+            "value": [
+              1797803778.133,
+              "64"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "GPU SM clock MHz",
+    "expression": "llmlab_gpu_sm_clock_mhz{engine=~\"sglang\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab_gpu_sm_clock_mhz",
+              "engine": "sglang",
+              "instance": "gpu-exporter:9835",
+              "job": "gpu"
+            },
+            "value": [
+              1797803778.137,
+              "2752"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "Thermal throttling",
+    "expression": "llmlab_gpu_thermal_throttling{engine=~\"sglang\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab_gpu_thermal_throttling",
+              "engine": "sglang",
+              "instance": "gpu-exporter:9835",
+              "job": "gpu"
+            },
+            "value": [
+              1797803778.139,
+              "0"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "Failed requests/s",
+    "expression": "sum by (engine, status) (rate(llmlab_client_requests_total{engine=~\"sglang\",status!=\"ok\"}[30s]))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "sglang",
+              "status": "http_error"
+            },
+            "value": [
+              1797803778.145,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "engine": "sglang",
+              "status": "timeout"
+            },
+            "value": [
+              1797803778.145,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "engine": "sglang",
+              "status": "aborted"
+            },
+            "value": [
+              1797803778.145,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "engine": "sglang",
+              "status": "client_error"
+            },
+            "value": [
+              1797803778.145,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "engine": "sglang",
+              "status": "stream_error"
+            },
+            "value": [
+              1797803778.145,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "engine": "sglang",
+              "status": "prompt_token_mismatch"
+            },
+            "value": [
+              1797803778.145,
+              "0"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

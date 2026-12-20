@@ -1,0 +1,75 @@
+groups:
+- name: llmlab-native
+  rules:
+  - record: llmlab:running
+    expr: sum(sglang:num_running_reqs{engine="sglang"})
+    labels:
+      engine: sglang
+  - record: llmlab:waiting
+    expr: sum(sglang:num_queue_reqs{engine="sglang"})
+    labels:
+      engine: sglang
+  - record: llmlab:kv_fraction
+    expr: sum(sglang:token_usage{engine="sglang"})
+    labels:
+      engine: sglang
+  - record: llmlab:prompt_tokens_per_second
+    expr: sum(rate(sglang:prompt_tokens_total{engine="sglang"}[30s]))
+    labels:
+      engine: sglang
+  - record: llmlab:generated_tokens_per_second
+    expr: sum(rate(sglang:generation_tokens_total{engine="sglang"}[30s]))
+    labels:
+      engine: sglang
+  - record: llmlab:ttft_seconds_bucket
+    expr: sum by (le) (rate(sglang:time_to_first_token_seconds_bucket{engine="sglang"}[30s]))
+    labels:
+      engine: sglang
+  - record: llmlab:itl_seconds_bucket
+    expr: sum by (le) (rate(sglang:inter_token_latency_seconds_bucket{engine="sglang"}[30s]))
+    labels:
+      engine: sglang
+  - record: llmlab:e2e_seconds_bucket
+    expr: sum by (le) (rate(sglang:e2e_request_latency_seconds_bucket{engine="sglang"}[30s]))
+    labels:
+      engine: sglang
+  - record: llmlab:prefix_hit_fraction
+    expr: avg(sglang:cache_hit_rate{engine="sglang"})
+    labels:
+      engine: sglang
+  - record: llmlab:running
+    expr: sum(vllm:num_requests_running{engine="vllm"})
+    labels:
+      engine: vllm
+  - record: llmlab:waiting
+    expr: sum(vllm:num_requests_waiting{engine="vllm"})
+    labels:
+      engine: vllm
+  - record: llmlab:kv_fraction
+    expr: sum(vllm:kv_cache_usage_perc{engine="vllm"})
+    labels:
+      engine: vllm
+  - record: llmlab:prompt_tokens_per_second
+    expr: sum(rate(vllm:prompt_tokens_total{engine="vllm"}[30s]))
+    labels:
+      engine: vllm
+  - record: llmlab:generated_tokens_per_second
+    expr: sum(rate(vllm:generation_tokens_total{engine="vllm"}[30s]))
+    labels:
+      engine: vllm
+  - record: llmlab:ttft_seconds_bucket
+    expr: sum by (le) (rate(vllm:time_to_first_token_seconds_bucket{engine="vllm"}[30s]))
+    labels:
+      engine: vllm
+  - record: llmlab:itl_seconds_bucket
+    expr: sum by (le) (rate(vllm:inter_token_latency_seconds_bucket{engine="vllm"}[30s]))
+    labels:
+      engine: vllm
+  - record: llmlab:e2e_seconds_bucket
+    expr: sum by (le) (rate(vllm:e2e_request_latency_seconds_bucket{engine="vllm"}[30s]))
+    labels:
+      engine: vllm
+  - record: llmlab:prefix_hit_fraction
+    expr: sum(rate(vllm:prefix_cache_hits_total{engine="vllm"}[30s])) / sum(rate(vllm:prefix_cache_queries_total{engine="vllm"}[30s]))
+    labels:
+      engine: vllm

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+models/
+data/*.jsonl
+data/tables.json
+results/raw/
+results/logs/
+results/active.json
+results/*.lock
+observability/.env
+.tools/

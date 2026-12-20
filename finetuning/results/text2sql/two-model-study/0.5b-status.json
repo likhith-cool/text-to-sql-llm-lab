@@ -1,0 +1,77 @@
+{
+  "grpo": {
+    "train": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 160.82,
+      "log": "runs\\text2sql\\two-model-study\\logs\\0.5b\\grpo-train.log",
+      "error": null,
+      "recompute_all_layers": false,
+      "precompute_reference_log_probs": false
+    },
+    "native": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 162.78,
+      "log": "runs\\text2sql\\two-model-study\\logs\\0.5b\\grpo-native.log",
+      "error": null
+    },
+    "bf16": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 121.04,
+      "log": "runs\\text2sql\\two-model-study\\logs\\0.5b\\grpo-bf16.log",
+      "error": null
+    }
+  },
+  "dapo": {
+    "train": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 133.86,
+      "log": "runs\\text2sql\\two-model-study\\logs\\0.5b\\dapo-train.log",
+      "error": null,
+      "recompute_all_layers": false,
+      "precompute_reference_log_probs": false
+    },
+    "native": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 143.94,
+      "log": "runs\\text2sql\\two-model-study\\logs\\0.5b\\dapo-native.log",
+      "error": null
+    },
+    "bf16": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 118.25,
+      "log": "runs\\text2sql\\two-model-study\\logs\\0.5b\\dapo-bf16.log",
+      "error": null
+    }
+  },
+  "gspo": {
+    "train": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 94.18,
+      "log": "runs\\text2sql\\two-model-study\\logs\\0.5b\\gspo-train.log",
+      "error": null,
+      "recompute_all_layers": false,
+      "precompute_reference_log_probs": false
+    },
+    "native": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 119.64,
+      "log": "runs\\text2sql\\two-model-study\\logs\\0.5b\\gspo-native.log",
+      "error": null
+    },
+    "bf16": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 118.62,
+      "log": "runs\\text2sql\\two-model-study\\logs\\0.5b\\gspo-bf16.log",
+      "error": null
+    }
+  }
+}

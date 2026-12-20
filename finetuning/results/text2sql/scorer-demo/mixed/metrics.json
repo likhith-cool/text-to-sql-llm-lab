@@ -1,0 +1,23 @@
+{
+  "task": "text2sql",
+  "dataset": "synthetic",
+  "dataset_id": "8294b119a8677d22b81c0ca58f690442a43fd11838f16d93560535894a7c466a",
+  "inference": "fixture",
+  "seed": null,
+  "experiment": "mixed",
+  "benchmark_id": "2361cb050064f2743efdf7894661f5710439dc96542b75842df9364b712520a3",
+  "execution_accuracy": 0.666667,
+  "execution_accuracy_n": 120,
+  "execution_success_rate": 0.666667,
+  "execution_success_rate_n": 120,
+  "normalized_exact_match": 0.666667,
+  "normalized_exact_match_n": 120,
+  "examples": 120,
+  "reference_errors": 0,
+  "over_context": 0,
+  "token_limit_hits": 0,
+  "mean_latency_ms": null,
+  "median_latency_ms": null,
+  "tokens_per_second": null,
+  "training": null
+}

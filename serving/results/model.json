@@ -1,0 +1,16 @@
+{
+  "base_model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+  "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+  "adapter_sha256": "f731762c2efe520731715c7f9a0351e7191f3a9ee6024ef03b54762f9227dfe9",
+  "dtype": "bfloat16",
+  "merge_seconds": 231.997,
+  "weights_sha256": {
+    "model-00001-of-00004.safetensors": "8feac9215ef5c49d3eed1b1f2aa8f0707bcf9a622b72493321d0cbb01a823fec",
+    "model-00002-of-00004.safetensors": "c832cd4cef6f6822b09566066990ef48622821bd381e3da4da3ff81dcda7244e",
+    "model-00003-of-00004.safetensors": "2184efb9a15eb85b6ef323b04a291c8ed370aa0700335e37a8a8a0d3512c821d",
+    "model-00004-of-00004.safetensors": "e7cd2b89af069803c41a71a0b6ea2f8b1b8cf32f2343b891dac6238a1f90f0dc"
+  },
+  "weights_bytes": 6171926816,
+  "tokenizer_sha256": "6b4360dd6a184650ffc48056c2569bc603f896c5adfe94b10f1c79f809638aa5",
+  "chat_template_sha256": "8aa40ce145adb73cb3a75194dc0224702a95850ec5275cabb728496bbd749fc6"
+}

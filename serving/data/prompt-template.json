@@ -1,0 +1,7 @@
+{
+  "system": "Translate the question to SQLite SQL. Return a single read-only query, with no explanation.",
+  "user": "Schema:\n{schema}\n\nQuestion: {question}",
+  "evidence_suffix": "\nEvidence: {evidence}",
+  "chat_template": "Tokenizer's saved chat_template.jinja with add_generation_prompt=true",
+  "source": "unsloth-local-lab/finetune_lab/tasks/text2sql.py:prompt"
+}

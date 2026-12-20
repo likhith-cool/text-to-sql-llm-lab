@@ -1,0 +1,7 @@
+ARG PYTHON_IMAGE=python:3.12-slim
+FROM ${PYTHON_IMAGE}
+RUN pip install --no-cache-dir prometheus-client==0.27.0 nvidia-ml-py==13.620.70
+WORKDIR /exporter
+COPY observability/gpu_exporter.py ./
+COPY llm_lab/gpu.py ./
+CMD ["python", "gpu_exporter.py"]

@@ -1,0 +1,4 @@
+# Install CUDA PyTorch first using the README instructions.
+unsloth[cu128-torch2100]==2026.12.8
+trl==0.29.0
+transformers==5.5.0

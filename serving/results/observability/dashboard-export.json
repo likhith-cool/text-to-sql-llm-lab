@@ -1,0 +1,571 @@
+{
+  "uid": "llm-serving-lab",
+  "title": "LLM Serving Lab",
+  "schemaVersion": 39,
+  "refresh": "5s",
+  "time": {
+    "from": "now-30m",
+    "to": "now"
+  },
+  "templating": {
+    "list": [
+      {
+        "name": "engine",
+        "type": "custom",
+        "query": "vllm,sglang",
+        "multi": true,
+        "includeAll": true,
+        "current": {
+          "text": "All",
+          "value": "$__all"
+        }
+      }
+    ]
+  },
+  "panels": [
+    {
+      "id": 100,
+      "type": "row",
+      "title": "Traffic",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 1
+      },
+      "collapsed": false
+    },
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "Requests/s",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "sum by (engine) (rate(llmlab_client_requests_total{engine=~\"$engine\"}[30s]))",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 1,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "Running requests",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "llmlab:running{engine=~\"$engine\"}",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 8,
+        "y": 1,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Waiting requests",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "llmlab:waiting{engine=~\"$engine\"}",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 16,
+        "y": 1,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 4,
+      "type": "timeseries",
+      "title": "Prompt tokens/s",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "llmlab:prompt_tokens_per_second{engine=~\"$engine\"}",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 9,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 5,
+      "type": "timeseries",
+      "title": "Generated tokens/s",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "llmlab:generated_tokens_per_second{engine=~\"$engine\"}",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 8,
+        "y": 9,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 105,
+      "type": "row",
+      "title": "Latency",
+      "gridPos": {
+        "x": 0,
+        "y": 17,
+        "w": 24,
+        "h": 1
+      },
+      "collapsed": false
+    },
+    {
+      "id": 6,
+      "type": "timeseries",
+      "title": "TTFT p50 (s)",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.5, sum by (engine, le) (llmlab:ttft_seconds_bucket{engine=~\"$engine\"}))",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 18,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 7,
+      "type": "timeseries",
+      "title": "TTFT p95 (s)",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.95, sum by (engine, le) (llmlab:ttft_seconds_bucket{engine=~\"$engine\"}))",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 8,
+        "y": 18,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 8,
+      "type": "timeseries",
+      "title": "TTFT p99 (s)",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.99, sum by (engine, le) (llmlab:ttft_seconds_bucket{engine=~\"$engine\"}))",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 16,
+        "y": 18,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 9,
+      "type": "timeseries",
+      "title": "ITL p50 (s)",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.5, sum by (engine, le) (llmlab:itl_seconds_bucket{engine=~\"$engine\"}))",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 26,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 10,
+      "type": "timeseries",
+      "title": "ITL p95 (s)",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.95, sum by (engine, le) (llmlab:itl_seconds_bucket{engine=~\"$engine\"}))",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 8,
+        "y": 26,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 11,
+      "type": "timeseries",
+      "title": "E2E p50 (s)",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.5, sum by (engine, le) (llmlab:e2e_seconds_bucket{engine=~\"$engine\"}))",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 16,
+        "y": 26,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 12,
+      "type": "timeseries",
+      "title": "E2E p95 (s)",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.95, sum by (engine, le) (llmlab:e2e_seconds_bucket{engine=~\"$engine\"}))",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 34,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 13,
+      "type": "timeseries",
+      "title": "E2E p99 (s)",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.99, sum by (engine, le) (llmlab:e2e_seconds_bucket{engine=~\"$engine\"}))",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 8,
+        "y": 34,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 113,
+      "type": "row",
+      "title": "Cache",
+      "gridPos": {
+        "x": 0,
+        "y": 42,
+        "w": 24,
+        "h": 1
+      },
+      "collapsed": false
+    },
+    {
+      "id": 14,
+      "type": "timeseries",
+      "title": "KV cache usage %",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "100 * llmlab:kv_fraction{engine=~\"$engine\"}",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 43,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 15,
+      "type": "timeseries",
+      "title": "Prefix cache hit rate %",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "100 * llmlab:prefix_hit_fraction{engine=~\"$engine\"}",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 8,
+        "y": 43,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 115,
+      "type": "row",
+      "title": "GPU",
+      "gridPos": {
+        "x": 0,
+        "y": 51,
+        "w": 24,
+        "h": 1
+      },
+      "collapsed": false
+    },
+    {
+      "id": 16,
+      "type": "timeseries",
+      "title": "GPU utilization %",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "llmlab_gpu_gpu_utilization_percent{engine=~\"$engine\"}",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 52,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 17,
+      "type": "timeseries",
+      "title": "GPU memory MiB",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "llmlab_gpu_memory_used_mib{engine=~\"$engine\"}",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 8,
+        "y": 52,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 18,
+      "type": "timeseries",
+      "title": "GPU power W",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "llmlab_gpu_power_watts{engine=~\"$engine\"}",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 16,
+        "y": 52,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 19,
+      "type": "timeseries",
+      "title": "GPU temperature °C",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "llmlab_gpu_temperature_c{engine=~\"$engine\"}",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 60,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 20,
+      "type": "timeseries",
+      "title": "GPU SM clock MHz",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "llmlab_gpu_sm_clock_mhz{engine=~\"$engine\"}",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 8,
+        "y": 60,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 21,
+      "type": "timeseries",
+      "title": "Thermal throttling",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "llmlab_gpu_thermal_throttling{engine=~\"$engine\"}",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 16,
+        "y": 60,
+        "w": 8,
+        "h": 8
+      }
+    },
+    {
+      "id": 121,
+      "type": "row",
+      "title": "Errors",
+      "gridPos": {
+        "x": 0,
+        "y": 68,
+        "w": 24,
+        "h": 1
+      },
+      "collapsed": false
+    },
+    {
+      "id": 22,
+      "type": "timeseries",
+      "title": "Failed requests/s",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "llmlab-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "sum by (engine, status) (rate(llmlab_client_requests_total{engine=~\"$engine\",status!=\"ok\"}[30s]))",
+          "refId": "A",
+          "legendFormat": "{{engine}} {{status}}"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 69,
+        "w": 8,
+        "h": 8
+      }
+    }
+  ]
+}

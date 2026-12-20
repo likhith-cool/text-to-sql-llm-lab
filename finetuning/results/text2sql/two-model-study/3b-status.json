@@ -1,0 +1,280 @@
+{
+  "base-4bit": {
+    "native": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 146.59,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\base-4bit-native.log",
+      "error": null
+    }
+  },
+  "base-8bit": {
+    "native": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 132.37,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\base-8bit-native.log",
+      "error": null
+    }
+  },
+  "base": {
+    "native": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 134.89,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\base-native.log",
+      "error": null
+    }
+  },
+  "sft-qlora": {
+    "train": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 113.94,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\sft-qlora-train.log",
+      "error": null
+    },
+    "native": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 164.88,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\sft-qlora-native.log",
+      "error": null
+    },
+    "bf16": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 157.1,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\sft-qlora-bf16.log",
+      "error": null
+    }
+  },
+  "sft-lora8": {
+    "train": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 144.06,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\sft-lora8-train.log",
+      "error": null
+    },
+    "native": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 196.26,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\sft-lora8-native.log",
+      "error": null
+    },
+    "bf16": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 153.72,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\sft-lora8-bf16.log",
+      "error": null
+    }
+  },
+  "sft-lora": {
+    "train": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 124.34,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\sft-lora-train.log",
+      "error": null
+    },
+    "native": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 173.95,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\sft-lora-native.log",
+      "error": null
+    },
+    "bf16": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 139.9,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\sft-lora-bf16.log",
+      "error": null
+    }
+  },
+  "sft-full": {
+    "train": {
+      "status": "infeasible_vram",
+      "error": "Full 3B tuning requires approximately 12 GB for BF16 parameters and gradients alone, before optimizer state and activations."
+    }
+  },
+  "cpt-qlora": {
+    "train": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 101.06,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\cpt-qlora-train.log",
+      "error": null
+    },
+    "native": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 202.09,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\cpt-qlora-native.log",
+      "error": null
+    },
+    "bf16": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 279.39,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\cpt-qlora-bf16.log",
+      "error": null
+    }
+  },
+  "cpt-sft": {
+    "train": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 114.85,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\cpt-sft-train.log",
+      "error": null
+    },
+    "native": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 200.43,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\cpt-sft-native.log",
+      "error": null
+    },
+    "bf16": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 175.69,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\cpt-sft-bf16.log",
+      "error": null
+    }
+  },
+  "dpo": {
+    "train": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 165.72,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\dpo-train.log",
+      "error": null
+    },
+    "native": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 195.62,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\dpo-native.log",
+      "error": null
+    },
+    "bf16": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 159.22,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\dpo-bf16.log",
+      "error": null
+    }
+  },
+  "orpo": {
+    "train": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 145.22,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\orpo-train.log",
+      "error": null
+    },
+    "native": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 193.91,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\orpo-native.log",
+      "error": null
+    },
+    "bf16": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 135.14,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\orpo-bf16.log",
+      "error": null
+    }
+  },
+  "kto": {
+    "train": {
+      "status": "out_of_memory",
+      "returncode": 1,
+      "wall_seconds": 145.5,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\kto-train-recompute-precomputed-reference.log",
+      "error": ":27,  1.19it/s]\nTrain dataset reference log probs:  67%|██████▋   | 64/96 [00:59<00:26,  1.22it/s]\nTrain dataset reference log probs:  68%|██████▊   | 65/96 [01:00<00:29,  1.06it/s]\nTrain dataset reference log probs:  69%|██████▉   | 66/96 [01:01<00:31,  1.04s/it]\nTrain dataset reference log probs:  70%|██████▉   | 67/96 [01:02<00:26,  1.09it/s]\nTrain dataset reference log probs:  71%|███████   | 68/96 [01:03<00:29,  1.05s/it]\nTrain dataset reference log probs:  72%|███████▏  | 69/96 [01:04<00:30,  1.14s/it]\nTrain dataset reference log probs:  73%|███████▎  | 70/96 [01:06<00:34,  1.32s/it]\nTrain dataset reference log probs:  74%|███████▍  | 71/96 [01:07<00:27,  1.12s/it]\nTrain dataset reference log probs:  75%|███████▌  | 72/96 [01:08<00:30,  1.25s/it]\nTrain dataset reference log probs:  76%|███████▌  | 73/96 [01:09<00:24,  1.08s/it]\nTrain dataset reference log probs:  77%|███████▋  | 74/96 [01:10<00:20,  1.09it/s]\nTrain dataset reference log probs:  78%|███████▊  | 75/96 [01:10<00:16,  1.29it/s]\nTrain dataset reference log probs:  79%|███████▉  | 76/96 [01:11<00:18,  1.09it/s]\nTrain dataset reference log probs:  80%|████████  | 77/96 [01:13<00:20,  1.05s/it]\nTrain dataset reference log probs:  81%|████████▏ | 78/96 [01:13<00:15,  1.14it/s]\nTrain dataset reference log probs:  82%|████████▏ | 79/96 [01:14<00:13,  1.23it/s]\nTrain dataset reference log probs:  83%|████████▎ | 80/96 [01:14<00:11,  1.42it/s]\nTrain dataset reference log probs:  84%|████████▍ | 81/96 [01:15<00:09,  1.58it/s]\nTrain dataset reference log probs:  85%|████████▌ | 82/96 [01:16<00:11,  1.17it/s]\nTrain dataset reference log probs:  86%|████████▋ | 83/96 [01:17<00:13,  1.00s/it]\nTrain dataset reference log probs:  88%|████████▊ | 84/96 [01:18<00:10,  1.18it/s]\nTrain dataset reference log probs:  89%|████████▊ | 85/96 [01:19<00:10,  1.01it/s]\nTrain dataset reference log probs:  90%|████████▉ | 86/96 [01:21<00:10,  1.10s/it]\nTrain dataset reference log probs:  91%|█████████ | 87/96 [01:21<00:08,  1.09it/s]\nTrain dataset reference log probs:  92%|█████████▏| 88/96 [01:23<00:08,  1.05s/it]\nTrain dataset reference log probs:  93%|█████████▎| 89/96 [01:24<00:07,  1.13s/it]\nTrain dataset reference log probs:  94%|█████████▍| 90/96 [01:24<00:05,  1.08it/s]\nTrain dataset reference log probs:  95%|█████████▍| 91/96 [01:25<00:03,  1.30it/s]\nTrain dataset reference log probs:  96%|█████████▌| 92/96 [01:26<00:03,  1.13it/s]\nTrain dataset reference log probs:  97%|█████████▋| 93/96 [01:26<00:02,  1.34it/s]\nTrain dataset reference log probs:  98%|█████████▊| 94/96 [01:27<00:01,  1.37it/s]\nTrain dataset reference log probs:  99%|█████████▉| 95/96 [01:28<00:00,  1.48it/s]\nTrain dataset reference log probs: 100%|██████████| 96/96 [01:28<00:00,  1.33it/s]\nTrain dataset reference log probs: 100%|██████████| 96/96 [01:28<00:00,  1.08it/s]\n==((====))==  Unsloth - 2x faster free finetuning | Num GPUs used = 1\n   \\\\   /|    Num examples = 192 | Num Epochs = 1 | Total steps = 24\nO^O/ \\_/ \\    Batch size per device = 2 | Gradient accumulation steps = 4\n\\        /    Data Parallel GPUs = 1 | Total batch size (2 x 4 x 1) = 8\n \"-____-\"     Trainable parameters = 14,966,784 of 3,115,872,256 (0.48% trained)\n\n  0%|          | 0/24 [00:00<?, ?it/s]Unsloth: the 4-bit base keeps its 4-bit kernels (the micro-batch size is unknown).\nUnsloth: Will smartly offload gradients to save VRAM!\nUnsloth: Double buffering enabled (parallel H2D + compute) for backward pass.\nOutOfMemoryError: CUDA out of memory. Tried to allocate 848.00 MiB. GPU 0 has a total capacity of 7.93 GiB of which 0 bytes is free. 7.52 GiB allowed; Of the allocated memory 6.38 GiB is allocated by PyTorch, and 631.89 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n\n  0%|          | 0/24 [00:08<?, ?it/s]\n",
+      "recompute_all_layers": true,
+      "precompute_reference_log_probs": true
+    }
+  },
+  "grpo": {
+    "train": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 186.02,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\grpo-train.log",
+      "error": null,
+      "recompute_all_layers": false,
+      "precompute_reference_log_probs": false
+    },
+    "native": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 177.79,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\grpo-native.log",
+      "error": null
+    },
+    "bf16": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 211.53,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\grpo-bf16.log",
+      "error": null
+    }
+  },
+  "dapo": {
+    "train": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 184.5,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\dapo-train.log",
+      "error": null,
+      "recompute_all_layers": false,
+      "precompute_reference_log_probs": false
+    },
+    "native": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 551.24,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\dapo-native.log",
+      "error": null
+    },
+    "bf16": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 208.9,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\dapo-bf16.log",
+      "error": null
+    }
+  },
+  "gspo": {
+    "train": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 153.06,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\gspo-train.log",
+      "error": null
+    },
+    "native": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 179.82,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\gspo-native.log",
+      "error": null
+    },
+    "bf16": {
+      "status": "completed",
+      "returncode": 0,
+      "wall_seconds": 165.35,
+      "log": "runs\\text2sql\\two-model-study\\logs\\3b\\gspo-bf16.log",
+      "error": null
+    }
+  }
+}

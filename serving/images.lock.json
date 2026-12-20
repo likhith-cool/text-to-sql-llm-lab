@@ -1,0 +1,61 @@
+{
+  "vllm": {
+    "image": "vllm/vllm-openai@sha256:626d4b152473e627bf5e90e91e4e37a654e9e3701c27926e89acec55a6cc3c56",
+    "image_id": "sha256:626d4b152473e627bf5e90e91e4e37a654e9e3701c27926e89acec55a6cc3c56",
+    "size_bytes": 36375496299,
+    "version": "0.35.0",
+    "torch": "2.14.0+cu132",
+    "cuda": "13.2",
+    "capability": [
+      12,
+      0
+    ],
+    "bf16": true,
+    "arch_list": [
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90",
+      "sm_100",
+      "sm_120"
+    ]
+  },
+  "sglang": {
+    "image": "lmsysorg/sglang@sha256:a5e89fd879e37fe08dedf8f764c3a9af54a018350b5e316b73f4dea3942f1850",
+    "image_id": "sha256:a5e89fd879e37fe08dedf8f764c3a9af54a018350b5e316b73f4dea3942f1850",
+    "size_bytes": 60352134076,
+    "version": "1.0.1",
+    "torch": "2.15.0+cu134",
+    "cuda": "13.4",
+    "capability": [
+      12,
+      0
+    ],
+    "bf16": true,
+    "arch_list": [
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90",
+      "sm_100",
+      "sm_120"
+    ]
+  },
+  "prometheus": {
+    "image": "prom/prometheus@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c",
+    "image_id": "sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c",
+    "size_bytes": 401430785,
+    "version_output": "prometheus, version 3.17.0 (branch: HEAD, revision: 09044a3c117f4690a75518ae0ef591a9c7181939)\n  build user:       root@3af7b7cf674a\n  build date:       20261211-08:25:24\n  go version:       go1.27.4\n  platform:         linux/amd64\n  tags:             netgo,builtinassets\n"
+  },
+  "grafana": {
+    "image": "grafana/grafana@sha256:0dcf4655bb133fe9f477dadc16c89b28d3da234b4598221ea693c391ac0d68b2",
+    "image_id": "sha256:0dcf4655bb133fe9f477dadc16c89b28d3da234b4598221ea693c391ac0d68b2",
+    "size_bytes": 2020195970,
+    "version_output": "grafana version 13.4.0\n"
+  },
+  "exporter-base": {
+    "image": "python@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14",
+    "image_id": "sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14",
+    "size_bytes": 177493956
+  }
+}

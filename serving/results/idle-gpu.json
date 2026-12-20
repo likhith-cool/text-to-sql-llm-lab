@@ -1,0 +1,13 @@
+{
+  "memory_used_mib": 252.0,
+  "memory_total_mib": 8151.0,
+  "power_watts": null,
+  "temperature_c": 57.0,
+  "sm_clock_mhz": 0.0,
+  "clock_event_flags": 4.0,
+  "thermal_throttling": 0.0,
+  "gpu_utilization_percent": null,
+  "timestamp": "2026-12-20T21:52:44.161506+00:00",
+  "source": "WSL2 NVML exporter via Prometheus",
+  "invalid_power_milliwatts": 50706123.0
+}

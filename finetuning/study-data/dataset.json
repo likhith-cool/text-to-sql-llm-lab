@@ -1,0 +1,25 @@
+{
+  "task": "text2sql",
+  "source": "spider",
+  "counts": {
+    "train": 6906,
+    "test": 1034
+  },
+  "training_filters": {
+    "bird_mini_dev_database_ids": [
+      "california_schools",
+      "card_games",
+      "codebase_community",
+      "debit_card_specializing",
+      "european_football_2",
+      "financial",
+      "formula_1",
+      "student_club",
+      "superhero",
+      "thrombosis_prediction",
+      "toxicology"
+    ],
+    "heldout_question_matches": "normalized exact",
+    "duplicate_training_rows": "database, question, normalized SQL"
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "dataset_id": "95c87a0828f91e8628864da5790e821fc4debeb67056873203f3bb5823a2cb08",
+  "verified_evaluations": 48,
+  "evaluations": [
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\base-4bit\\evaluations\\spider-45e8667dd897\\metrics.json",
+      "execution_accuracy": 0.229167,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\base-8bit\\evaluations\\spider-45e8667dd897\\metrics.json",
+      "execution_accuracy": 0.291667,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\base\\evaluations\\spider-45e8667dd897\\metrics.json",
+      "execution_accuracy": 0.270833,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\cpt-qlora\\evaluations\\spider-45e8667dd897\\metrics.json",
+      "execution_accuracy": 0.208333,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\cpt-qlora\\evaluations\\spider-5c552409e032\\metrics.json",
+      "execution_accuracy": 0.3125,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\cpt-sft\\evaluations\\spider-45e8667dd897\\metrics.json",
+      "execution_accuracy": 0.3125,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\cpt-sft\\evaluations\\spider-5c552409e032\\metrics.json",
+      "execution_accuracy": 0.333333,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\dpo\\evaluations\\spider-45e8667dd897\\metrics.json",
+      "execution_accuracy": 0.333333,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\dpo\\evaluations\\spider-5c552409e032\\metrics.json",
+      "execution_accuracy": 0.333333,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\kto\\evaluations\\spider-45e8667dd897\\metrics.json",
+      "execution_accuracy": 0.3125,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\kto\\evaluations\\spider-5c552409e032\\metrics.json",
+      "execution_accuracy": 0.333333,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\orpo\\evaluations\\spider-45e8667dd897\\metrics.json",
+      "execution_accuracy": 0.333333,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\orpo\\evaluations\\spider-5c552409e032\\metrics.json",
+      "execution_accuracy": 0.333333,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\sft-full\\evaluations\\spider-45e8667dd897\\metrics.json",
+      "execution_accuracy": 0.125,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\sft-lora8\\evaluations\\spider-45e8667dd897\\metrics.json",
+      "execution_accuracy": 0.333333,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\sft-lora8\\evaluations\\spider-5c552409e032\\metrics.json",
+      "execution_accuracy": 0.395833,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\sft-lora\\evaluations\\spider-45e8667dd897\\metrics.json",
+      "execution_accuracy": 0.375,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\sft-qlora\\evaluations\\spider-45e8667dd897\\metrics.json",
+      "execution_accuracy": 0.333333,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\all-methods-spider\\seed-3407\\sft-qlora\\evaluations\\spider-5c552409e032\\metrics.json",
+      "execution_accuracy": 0.333333,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\0.5b-policy-left-padding\\seed-3407\\dapo\\evaluations\\spider-45e8667dd897\\metrics.json",
+      "execution_accuracy": 0.333333,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\0.5b-policy-left-padding\\seed-3407\\dapo\\evaluations\\spider-5c552409e032\\metrics.json",
+      "execution_accuracy": 0.333333,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\0.5b-policy-left-padding\\seed-3407\\grpo\\evaluations\\spider-45e8667dd897\\metrics.json",
+      "execution_accuracy": 0.3125,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\0.5b-policy-left-padding\\seed-3407\\grpo\\evaluations\\spider-5c552409e032\\metrics.json",
+      "execution_accuracy": 0.354167,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\0.5b-policy-left-padding\\seed-3407\\gspo\\evaluations\\spider-45e8667dd897\\metrics.json",
+      "execution_accuracy": 0.3125,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\0.5b-policy-left-padding\\seed-3407\\gspo\\evaluations\\spider-5c552409e032\\metrics.json",
+      "execution_accuracy": 0.333333,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\base-4bit\\evaluations\\spider-3bd6d76b1299\\metrics.json",
+      "execution_accuracy": 0.5625,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\base-8bit\\evaluations\\spider-3bd6d76b1299\\metrics.json",
+      "execution_accuracy": 0.625,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\base\\evaluations\\spider-3bd6d76b1299\\metrics.json",
+      "execution_accuracy": 0.625,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\cpt-qlora\\evaluations\\spider-1c56ff3366ce\\metrics.json",
+      "execution_accuracy": 0.645833,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\cpt-qlora\\evaluations\\spider-3bd6d76b1299\\metrics.json",
+      "execution_accuracy": 0.604167,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\cpt-sft\\evaluations\\spider-1c56ff3366ce\\metrics.json",
+      "execution_accuracy": 0.708333,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\cpt-sft\\evaluations\\spider-3bd6d76b1299\\metrics.json",
+      "execution_accuracy": 0.75,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\dapo\\evaluations\\spider-1c56ff3366ce\\metrics.json",
+      "execution_accuracy": 0.729167,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\dapo\\evaluations\\spider-3bd6d76b1299\\metrics.json",
+      "execution_accuracy": 0.75,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\dpo\\evaluations\\spider-1c56ff3366ce\\metrics.json",
+      "execution_accuracy": 0.729167,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\dpo\\evaluations\\spider-3bd6d76b1299\\metrics.json",
+      "execution_accuracy": 0.75,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\grpo\\evaluations\\spider-1c56ff3366ce\\metrics.json",
+      "execution_accuracy": 0.729167,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\grpo\\evaluations\\spider-3bd6d76b1299\\metrics.json",
+      "execution_accuracy": 0.75,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\gspo\\evaluations\\spider-1c56ff3366ce\\metrics.json",
+      "execution_accuracy": 0.729167,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\gspo\\evaluations\\spider-3bd6d76b1299\\metrics.json",
+      "execution_accuracy": 0.75,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\orpo\\evaluations\\spider-1c56ff3366ce\\metrics.json",
+      "execution_accuracy": 0.708333,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\orpo\\evaluations\\spider-3bd6d76b1299\\metrics.json",
+      "execution_accuracy": 0.75,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\sft-lora8\\evaluations\\spider-1c56ff3366ce\\metrics.json",
+      "execution_accuracy": 0.75,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\sft-lora8\\evaluations\\spider-3bd6d76b1299\\metrics.json",
+      "execution_accuracy": 0.75,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\sft-lora\\evaluations\\spider-1c56ff3366ce\\metrics.json",
+      "execution_accuracy": 0.729167,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\sft-lora\\evaluations\\spider-3bd6d76b1299\\metrics.json",
+      "execution_accuracy": 0.729167,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\sft-qlora\\evaluations\\spider-1c56ff3366ce\\metrics.json",
+      "execution_accuracy": 0.708333,
+      "examples": 48
+    },
+    {
+      "metrics_file": "runs\\text2sql\\two-model-study\\3b\\seed-3407\\sft-qlora\\evaluations\\spider-3bd6d76b1299\\metrics.json",
+      "execution_accuracy": 0.75,
+      "examples": 48
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+benchmark_id,task,dataset,inference,model,experiment,seed,weights,examples,execution_accuracy,execution_success_rate,normalized_exact_match,reference_errors,over_context,token_limit_hits,mean_latency_ms,median_latency_ms,tokens_per_second,peak_inference_mib,train_records,optimizer_steps,train_seconds,peak_train_mib,pipeline_seconds,pipeline_peak_mib,trainable_parameters,checkpoint_mib,gpu
+2361cb050064f2743efdf7894661f5710439dc96542b75842df9364b712520a3,text2sql,synthetic,fixture,,gold,,,120,1,1,1,0,0,0,,,,,,,,,,,,,
+2361cb050064f2743efdf7894661f5710439dc96542b75842df9364b712520a3,text2sql,synthetic,fixture,,mixed,,,120,0.666667,0.666667,0.666667,0,0,0,,,,,,,,,,,,,

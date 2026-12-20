@@ -1,0 +1,5 @@
+{
+  "engine": "sglang",
+  "error": "sglang server exited before health check",
+  "utc": "2026-12-20T20:51:48.201361+00:00"
+}

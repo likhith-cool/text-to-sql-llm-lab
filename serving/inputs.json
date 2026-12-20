@@ -1,0 +1,25 @@
+{
+  "training_project": "../finetuning",
+  "model_path": "../finetuning/runs/text2sql/two-model-study/3b/seed-3407/sft-qlora/model",
+  "base_model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+  "base_revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+  "prompt_template_file": "data/prompt-template.json",
+  "prepared_dev_file": "../finetuning/data/text2sql/spider-pilot/test.jsonl",
+  "spider_dir": "../finetuning/data/downloads/spider/spider_data",
+  "spider_archive": "../finetuning/data/downloads/spider/spider_data.zip",
+  "eval_subset_file": "data/eval_ids.json",
+  "matching_0_5b_subset": "../finetuning/results/text2sql/all-methods-spider/shared-evaluation.json",
+  "seed": 3407,
+  "max_tokens": 160,
+  "timeout_seconds": 300,
+  "gpu_memory_fraction": 0.84,
+  "gpu_memory_fraction_overrides": {
+    "sglang": 0.94
+  },
+  "benchmark_profile": "smoke",
+  "matched_kv_tokens": 15824,
+  "kv_block_tokens": 16,
+  "max_sequences": 64,
+  "chunked_prefill_tokens": 1024,
+  "gpu_release_tolerance_mib": 128
+}

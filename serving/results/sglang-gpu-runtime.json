@@ -1,0 +1,17 @@
+{
+  "command": [
+    "docker",
+    "run",
+    "--rm",
+    "--gpus",
+    "all",
+    "--entrypoint",
+    "python",
+    "lmsysorg/sglang@sha256:a5e89fd879e37fe08dedf8f764c3a9af54a018350b5e316b73f4dea3942f1850",
+    "-c",
+    "import json, importlib.metadata as m, torch; print(json.dumps(dict(version=m.version('sglang'),torch=torch.__version__,cuda=torch.version.cuda,capability=torch.cuda.get_device_capability(),bf16=torch.cuda.is_bf16_supported(),arch_list=torch.cuda.get_arch_list()))); x=torch.ones((8,8),device='cuda',dtype=torch.bfloat16); print(float((x@x).sum()))"
+  ],
+  "returncode": 0,
+  "stdout": "{\"version\": \"1.0.1\", \"torch\": \"2.15.0+cu134\", \"cuda\": \"13.4\", \"capability\": [12, 0], \"bf16\": true, \"arch_list\": [\"sm_75\", \"sm_80\", \"sm_86\", \"sm_90\", \"sm_100\", \"sm_120\"]}\n512.0\n",
+  "stderr": ""
+}

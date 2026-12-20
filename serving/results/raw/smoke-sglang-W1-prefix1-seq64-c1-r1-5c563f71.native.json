@@ -1,0 +1,79 @@
+[
+  {
+    "utc": "2026-12-20T21:55:59.561005+00:00",
+    "kv_fraction": 0.0,
+    "prefix_hits": 336.0,
+    "prefix_queries": 2478.0,
+    "prefix_hit_fraction": 0.060836501901140684
+  },
+  {
+    "utc": "2026-12-20T21:56:00.620460+00:00",
+    "kv_fraction": 0.01,
+    "prefix_hits": 336.0,
+    "prefix_queries": 2478.0,
+    "prefix_hit_fraction": 0.09248554913294797
+  },
+  {
+    "utc": "2026-12-20T21:56:01.704315+00:00",
+    "kv_fraction": 0.01,
+    "prefix_hits": 336.0,
+    "prefix_queries": 2478.0,
+    "prefix_hit_fraction": 0.09248554913294797
+  },
+  {
+    "utc": "2026-12-20T21:56:02.840315+00:00",
+    "kv_fraction": 0.01,
+    "prefix_hits": 352.0,
+    "prefix_queries": 2651.0,
+    "prefix_hit_fraction": 0.0784313725490196
+  },
+  {
+    "utc": "2026-12-20T21:56:03.910269+00:00",
+    "kv_fraction": 0.01,
+    "prefix_hits": 352.0,
+    "prefix_queries": 2651.0,
+    "prefix_hit_fraction": 0.0784313725490196
+  },
+  {
+    "utc": "2026-12-20T21:56:04.931457+00:00",
+    "kv_fraction": 0.01,
+    "prefix_hits": 368.0,
+    "prefix_queries": 2855.0,
+    "prefix_hit_fraction": 0.8333333333333334
+  },
+  {
+    "utc": "2026-12-20T21:56:05.992668+00:00",
+    "kv_fraction": 0.0,
+    "prefix_hits": 528.0,
+    "prefix_queries": 3047.0,
+    "prefix_hit_fraction": 0.8333333333333334
+  },
+  {
+    "utc": "2026-12-20T21:56:07.041122+00:00",
+    "kv_fraction": 0.03,
+    "prefix_hits": 528.0,
+    "prefix_queries": 3047.0,
+    "prefix_hit_fraction": 0.04060913705583756
+  },
+  {
+    "utc": "2026-12-20T21:56:08.102039+00:00",
+    "kv_fraction": 0.03,
+    "prefix_hits": 528.0,
+    "prefix_queries": 3047.0,
+    "prefix_hit_fraction": 0.04060913705583756
+  },
+  {
+    "utc": "2026-12-20T21:56:09.166947+00:00",
+    "kv_fraction": 0.03,
+    "prefix_hits": 544.0,
+    "prefix_queries": 3441.0,
+    "prefix_hit_fraction": 0.9491525423728814
+  },
+  {
+    "utc": "2026-12-20T21:56:10.225449+00:00",
+    "kv_fraction": 0.03,
+    "prefix_hits": 544.0,
+    "prefix_queries": 3441.0,
+    "prefix_hit_fraction": 0.9491525423728814
+  }
+]

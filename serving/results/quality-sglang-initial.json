@@ -1,0 +1,26 @@
+{
+  "engine": "sglang",
+  "run_id": "quality-sglang-sglang-20261220T194701629168",
+  "examples": 48,
+  "scorable": 48,
+  "correct": 33,
+  "execution_accuracy": 0.6875,
+  "invalid_sql_rate": 0.10416666666666667,
+  "timeout_rate": 0.0,
+  "request_error_rate": 0.0,
+  "raw": "results/raw/quality-sglang-sglang-20261220T194701629168.jsonl",
+  "annotation_start": {
+    "status": "ok",
+    "response": {
+      "id": 1,
+      "message": "Annotation added"
+    }
+  },
+  "annotation_end": {
+    "status": "ok",
+    "response": {
+      "id": 2,
+      "message": "Annotation added"
+    }
+  }
+}

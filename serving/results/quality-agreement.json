@@ -1,0 +1,12 @@
+{
+  "paired_successes": 48,
+  "exact_output_agreement": 0.9791666666666666,
+  "normalized_sql_agreement": 0.9791666666666666,
+  "disagreements": [
+    {
+      "id": "spider-test-759",
+      "vllm_sha256": "eb13f975dc6175a132150e26036980b9b83295a3ea9a1ec8b85fd00573bde545",
+      "sglang_sha256": "af95b4f5f9ed59e072e0b5d24ab2acad3bc0321b7dc9d9615deee533e29632b6"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+# Credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Python and compiler artifacts
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.pytest-tmp/
+**/.cache/
+**/unsloth_compiled_cache/
+**/.tools/
+*.egg-info/
+*.pyc
+
+# Downloaded datasets and generated model artifacts
+finetuning/data/
+finetuning/runs/
+serving/models/
+serving/data/*.jsonl
+serving/data/tables.json
+serving/results/logs/
+serving/results/active.json
+serving/results/*.lock
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.gguf
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+
+# Editor and OS state
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

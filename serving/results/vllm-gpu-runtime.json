@@ -1,0 +1,17 @@
+{
+  "command": [
+    "docker",
+    "run",
+    "--rm",
+    "--gpus",
+    "all",
+    "--entrypoint",
+    "/usr/bin/python3",
+    "vllm/vllm-openai@sha256:626d4b152473e627bf5e90e91e4e37a654e9e3701c27926e89acec55a6cc3c56",
+    "-c",
+    "import json, importlib.metadata as m, torch; print(json.dumps(dict(version=m.version('vllm'),torch=torch.__version__,cuda=torch.version.cuda,capability=torch.cuda.get_device_capability(),bf16=torch.cuda.is_bf16_supported(),arch_list=torch.cuda.get_arch_list()))); x=torch.ones((8,8),device='cuda',dtype=torch.bfloat16); print(float((x@x).sum()))"
+  ],
+  "returncode": 0,
+  "stdout": "{\"version\": \"0.35.0\", \"torch\": \"2.14.0+cu132\", \"cuda\": \"13.2\", \"capability\": [12, 0], \"bf16\": true, \"arch_list\": [\"sm_75\", \"sm_80\", \"sm_86\", \"sm_90\", \"sm_100\", \"sm_120\"]}\n512.0\n",
+  "stderr": ""
+}

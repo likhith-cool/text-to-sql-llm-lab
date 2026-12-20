@@ -1,0 +1,41 @@
+services:
+  prometheus:
+    image: ${PROMETHEUS_IMAGE}
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--web.enable-lifecycle", "--storage.tsdb.retention.time=7d"]
+    ports: ["127.0.0.1:9090:9090"]
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./rules:/etc/prometheus/rules:ro
+      - prometheus-data:/prometheus
+    networks: [lab]
+  grafana:
+    image: ${GRAFANA_IMAGE}
+    ports: ["127.0.0.1:3000:3000"]
+    environment:
+      GF_SECURITY_ADMIN_USER: ${GRAFANA_ADMIN_USER:?Set GRAFANA_ADMIN_USER in serving/.env}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?Set GRAFANA_ADMIN_PASSWORD in serving/.env}
+      GF_AUTH_ANONYMOUS_ENABLED: "false"
+    volumes:
+      - ./provisioning:/etc/grafana/provisioning:ro
+      - ./dashboards:/var/lib/grafana/dashboards:ro
+      - grafana-data:/var/lib/grafana
+    networks: [lab]
+  gpu-exporter:
+    build:
+      context: ..
+      dockerfile: observability/Dockerfile.exporter
+      args:
+        PYTHON_IMAGE: ${EXPORTER_IMAGE}
+    gpus: all
+    environment:
+      NVIDIA_DRIVER_CAPABILITIES: utility
+    volumes:
+      - ../results:/results:ro
+    networks: [lab]
+networks:
+  lab:
+    external: true
+    name: llm-serving-lab
+volumes:
+  prometheus-data:
+  grafana-data:

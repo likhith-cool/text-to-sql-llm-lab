@@ -1,0 +1,5 @@
+{
+  "engine": "vllm",
+  "error": "vllm server exited before health check",
+  "utc": "2026-12-20T20:40:05.101147+00:00"
+}

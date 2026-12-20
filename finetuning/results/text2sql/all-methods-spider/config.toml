@@ -1,0 +1,19 @@
+task = "text2sql"
+model = "Qwen/Qwen2.5-0.5B-Instruct"
+revision = "7ae5576"
+max_length = 2048
+max_new_tokens = 160
+rollout_tokens = 128
+lora_rank = 8
+gradient_accumulation = 4
+num_generations = 2
+
+[smoke]
+train_limit = 96
+eval_limit = 48
+max_steps = 24
+
+[benchmark]
+train_limit = 1500
+eval_limit = 0
+max_steps = -1

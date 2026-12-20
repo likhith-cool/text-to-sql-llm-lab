@@ -1,0 +1,22 @@
+{
+  "dev_count": 1034,
+  "quality_count": 48,
+  "prompt_length": {
+    "min": 149,
+    "median": 281.0,
+    "p95": 885.0,
+    "max": 907
+  },
+  "context_length": 1280,
+  "max_tokens": 160,
+  "stop_token_ids": [
+    151645,
+    151643
+  ],
+  "stop_text": [
+    "<|im_end|>",
+    "<|endoftext|>"
+  ],
+  "prompt_sha256": "215bae70f850d8463ac697768022d41162e2fb9c4d7a9ab9e1fb1595efc8f89b",
+  "eval_ids_sha256": "d067f01e73477ce684562eb54ca10b54faff39a2e0670943e93d0d536c9c4393"
+}

@@ -1,0 +1,99 @@
+{
+  "dataset": "filtered Spider train/dev",
+  "train_count": 96,
+  "eval_count": 48,
+  "train_fingerprint": "2a0645f248858a2546b69cdcb191bc61134eda50a573dc32d3ae5f80a01b12f1",
+  "eval_fingerprint": "95c87a0828f91e8628864da5790e821fc4debeb67056873203f3bb5823a2cb08",
+  "training_database_ids": 70,
+  "test_database_ids": 17,
+  "eval_context": 1536,
+  "max_prompt_and_completion": 1059,
+  "recipes": {
+    "sft-qlora": {
+      "records": 96,
+      "dropped": {
+        "too_long": 0,
+        "no_rejected_answer": 0
+      }
+    },
+    "sft-lora8": {
+      "records": 96,
+      "dropped": {
+        "too_long": 0,
+        "no_rejected_answer": 0
+      }
+    },
+    "sft-lora": {
+      "records": 96,
+      "dropped": {
+        "too_long": 0,
+        "no_rejected_answer": 0
+      }
+    },
+    "sft-full": {
+      "records": 96,
+      "dropped": {
+        "too_long": 0,
+        "no_rejected_answer": 0
+      }
+    },
+    "cpt-qlora": {
+      "records": 96,
+      "dropped": {
+        "too_long": 0,
+        "no_rejected_answer": 0
+      }
+    },
+    "cpt-sft": {
+      "records": 96,
+      "dropped": {
+        "too_long": 0,
+        "no_rejected_answer": 0
+      }
+    },
+    "dpo": {
+      "records": 96,
+      "dropped": {
+        "too_long": 0,
+        "no_rejected_answer": 0
+      }
+    },
+    "orpo": {
+      "records": 96,
+      "dropped": {
+        "too_long": 0,
+        "no_rejected_answer": 0
+      }
+    },
+    "kto": {
+      "records": 192,
+      "dropped": {
+        "too_long": 0,
+        "no_rejected_answer": 0
+      }
+    },
+    "grpo": {
+      "records": 96,
+      "dropped": {
+        "too_long": 0,
+        "no_rejected_answer": 0
+      }
+    },
+    "dapo": {
+      "records": 96,
+      "dropped": {
+        "too_long": 0,
+        "no_rejected_answer": 0
+      }
+    },
+    "gspo": {
+      "records": 96,
+      "dropped": {
+        "too_long": 0,
+        "no_rejected_answer": 0
+      }
+    }
+  },
+  "train_gold_errors": [],
+  "test_gold_errors": []
+}

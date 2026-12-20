@@ -1,0 +1,559 @@
+[
+  {
+    "panel": "Requests/s",
+    "expression": "sum by (engine) (rate(llmlab_client_requests_total{engine=~\"vllm\"}[30s]))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "vllm"
+            },
+            "value": [
+              1797802719.916,
+              "0.48529999999999995"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "Running requests",
+    "expression": "llmlab:running{engine=~\"vllm\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab:running",
+              "engine": "vllm"
+            },
+            "value": [
+              1797802719.921,
+              "2"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "Waiting requests",
+    "expression": "llmlab:waiting{engine=~\"vllm\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab:waiting",
+              "engine": "vllm"
+            },
+            "value": [
+              1797802719.923,
+              "0"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "Prompt tokens/s",
+    "expression": "llmlab:prompt_tokens_per_second{engine=~\"vllm\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab:prompt_tokens_per_second",
+              "engine": "vllm"
+            },
+            "value": [
+              1797802719.925,
+              "208.94678571428574"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "Generated tokens/s",
+    "expression": "llmlab:generated_tokens_per_second{engine=~\"vllm\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab:generated_tokens_per_second",
+              "engine": "vllm"
+            },
+            "value": [
+              1797802719.926,
+              "18.291407142857146"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "TTFT p50 (s)",
+    "expression": "histogram_quantile(0.5, sum by (engine, le) (llmlab:ttft_seconds_bucket{engine=~\"vllm\"}))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "vllm"
+            },
+            "value": [
+              1797802719.929,
+              "0.08"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "TTFT p95 (s)",
+    "expression": "histogram_quantile(0.95, sum by (engine, le) (llmlab:ttft_seconds_bucket{engine=~\"vllm\"}))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "vllm"
+            },
+            "value": [
+              1797802719.933,
+              "21.99999999999996"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "TTFT p99 (s)",
+    "expression": "histogram_quantile(0.99, sum by (engine, le) (llmlab:ttft_seconds_bucket{engine=~\"vllm\"}))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "vllm"
+            },
+            "value": [
+              1797802719.936,
+              "36.40000000000002"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "ITL p50 (s)",
+    "expression": "histogram_quantile(0.5, sum by (engine, le) (llmlab:itl_seconds_bucket{engine=~\"vllm\"}))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "vllm"
+            },
+            "value": [
+              1797802719.938,
+              "0.037848605577689244"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "ITL p95 (s)",
+    "expression": "histogram_quantile(0.95, sum by (engine, le) (llmlab:itl_seconds_bucket{engine=~\"vllm\"}))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "vllm"
+            },
+            "value": [
+              1797802719.94,
+              "0.04941235059760956"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "E2E p50 (s)",
+    "expression": "histogram_quantile(0.5, sum by (engine, le) (llmlab:e2e_seconds_bucket{engine=~\"vllm\"}))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "vllm"
+            },
+            "value": [
+              1797802719.946,
+              "1.125"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "E2E p95 (s)",
+    "expression": "histogram_quantile(0.95, sum by (engine, le) (llmlab:e2e_seconds_bucket{engine=~\"vllm\"}))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "vllm"
+            },
+            "value": [
+              1797802719.948,
+              "21.999999999999993"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "E2E p99 (s)",
+    "expression": "histogram_quantile(0.99, sum by (engine, le) (llmlab:e2e_seconds_bucket{engine=~\"vllm\"}))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "vllm"
+            },
+            "value": [
+              1797802719.951,
+              "28.400000000000013"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "KV cache usage %",
+    "expression": "100 * llmlab:kv_fraction{engine=~\"vllm\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "vllm"
+            },
+            "value": [
+              1797802719.952,
+              "5.060728744939269"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "Prefix cache hit rate %",
+    "expression": "100 * llmlab:prefix_hit_fraction{engine=~\"vllm\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "vllm"
+            },
+            "value": [
+              1797802719.958,
+              "47.21311475409836"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "GPU utilization %",
+    "expression": "llmlab_gpu_gpu_utilization_percent{engine=~\"vllm\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab_gpu_gpu_utilization_percent",
+              "engine": "vllm",
+              "instance": "gpu-exporter:9835",
+              "job": "gpu"
+            },
+            "value": [
+              1797802719.959,
+              "59"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "GPU memory MiB",
+    "expression": "llmlab_gpu_memory_used_mib{engine=~\"vllm\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab_gpu_memory_used_mib",
+              "engine": "vllm",
+              "instance": "gpu-exporter:9835",
+              "job": "gpu"
+            },
+            "value": [
+              1797802719.96,
+              "7263.09765625"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "GPU power W",
+    "expression": "llmlab_gpu_power_watts{engine=~\"vllm\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab_gpu_power_watts",
+              "engine": "vllm",
+              "instance": "gpu-exporter:9835",
+              "job": "gpu"
+            },
+            "value": [
+              1797802719.962,
+              "54.474"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "GPU temperature °C",
+    "expression": "llmlab_gpu_temperature_c{engine=~\"vllm\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab_gpu_temperature_c",
+              "engine": "vllm",
+              "instance": "gpu-exporter:9835",
+              "job": "gpu"
+            },
+            "value": [
+              1797802719.963,
+              "62"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "GPU SM clock MHz",
+    "expression": "llmlab_gpu_sm_clock_mhz{engine=~\"vllm\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab_gpu_sm_clock_mhz",
+              "engine": "vllm",
+              "instance": "gpu-exporter:9835",
+              "job": "gpu"
+            },
+            "value": [
+              1797802719.965,
+              "2767"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "Thermal throttling",
+    "expression": "llmlab_gpu_thermal_throttling{engine=~\"vllm\"}",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "llmlab_gpu_thermal_throttling",
+              "engine": "vllm",
+              "instance": "gpu-exporter:9835",
+              "job": "gpu"
+            },
+            "value": [
+              1797802719.966,
+              "0"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "panel": "Failed requests/s",
+    "expression": "sum by (engine, status) (rate(llmlab_client_requests_total{engine=~\"vllm\",status!=\"ok\"}[30s]))",
+    "has_data": true,
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "engine": "vllm",
+              "status": "http_error"
+            },
+            "value": [
+              1797802719.968,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "engine": "vllm",
+              "status": "timeout"
+            },
+            "value": [
+              1797802719.968,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "engine": "vllm",
+              "status": "aborted"
+            },
+            "value": [
+              1797802719.968,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "engine": "vllm",
+              "status": "client_error"
+            },
+            "value": [
+              1797802719.968,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "engine": "vllm",
+              "status": "stream_error"
+            },
+            "value": [
+              1797802719.968,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "engine": "vllm",
+              "status": "prompt_token_mismatch"
+            },
+            "value": [
+              1797802719.968,
+              "0"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

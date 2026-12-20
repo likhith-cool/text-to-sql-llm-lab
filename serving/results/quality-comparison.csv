@@ -1,0 +1,3 @@
+engine,memory_fraction,kv_cache_tokens,output_tokens_per_second,ttft_p95_ms,tpot_p95_ms,e2e_p95_ms,examples,correct,execution_accuracy,invalid_sql_rate,timeout_rate,request_error_rate
+vllm,0.84,15824,28.74,199.27,37.02,2726.80,48,33,0.6875,0.10416666666666667,0.0,0.0
+sglang,0.94,15824,22.73,228.46,59.10,3244.44,48,33,0.6875,0.10416666666666667,0.0,0.0

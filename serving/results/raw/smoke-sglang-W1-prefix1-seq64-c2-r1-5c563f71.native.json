@@ -1,0 +1,23 @@
+[
+  {
+    "utc": "2026-12-20T21:56:13.821767+00:00",
+    "kv_fraction": 0.0,
+    "prefix_hits": 1904.0,
+    "prefix_queries": 4862.0,
+    "prefix_hit_fraction": 0.939203354297694
+  },
+  {
+    "utc": "2026-12-20T21:56:14.860563+00:00",
+    "kv_fraction": 0.03,
+    "prefix_hits": 1904.0,
+    "prefix_queries": 4862.0,
+    "prefix_hit_fraction": 0.9446494464944649
+  },
+  {
+    "utc": "2026-12-20T21:56:15.941031+00:00",
+    "kv_fraction": 0.05,
+    "prefix_hits": 2176.0,
+    "prefix_queries": 5359.0,
+    "prefix_hit_fraction": 0.9446494464944649
+  }
+]

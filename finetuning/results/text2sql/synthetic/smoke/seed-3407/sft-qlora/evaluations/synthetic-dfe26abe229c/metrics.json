@@ -1,0 +1,96 @@
+{
+  "experiment": "sft-qlora",
+  "seed": 3407,
+  "benchmark_id": "dfe26abe229c52ad8030e7e6c471184aff28cf139c2ef9811faf9c8e06ccb2df",
+  "task": "text2sql",
+  "dataset": "synthetic",
+  "dataset_id": "aa46ce21f602467a1f14eba30f314020f31bb0a7a9b6d633730ece3ae6b02e39",
+  "context": 1024,
+  "max_new_tokens": 160,
+  "decoding": "greedy",
+  "inference": "native",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae5576",
+  "packages": {
+    "unsloth": "2026.12.8",
+    "unsloth_zoo": "2026.12.6",
+    "torch": "2.10.0+cu128",
+    "transformers": "5.5.0",
+    "trl": "0.29.0",
+    "peft": "0.22.0",
+    "bitsandbytes": "0.51.0",
+    "datasets": "4.8.5"
+  },
+  "weights": "4bit",
+  "train_signature": "0e3d22d0636e4344721f418a106fb49dcd57ace592b9638536dfa2b5066edfa5",
+  "execution_accuracy": 0.833333,
+  "execution_accuracy_n": 12,
+  "execution_success_rate": 1,
+  "execution_success_rate_n": 12,
+  "normalized_exact_match": 0.583333,
+  "normalized_exact_match_n": 12,
+  "examples": 12,
+  "reference_errors": 0,
+  "over_context": 0,
+  "token_limit_hits": 0,
+  "mean_latency_ms": 813.31,
+  "median_latency_ms": 576.09,
+  "tokens_per_second": 26.44,
+  "peak_inference_mib": 500.2,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "training": {
+    "signature": "0e3d22d0636e4344721f418a106fb49dcd57ace592b9638536dfa2b5066edfa5",
+    "configuration": {
+      "settings": {
+        "task": "text2sql",
+        "model": "Qwen/Qwen2.5-0.5B-Instruct",
+        "max_length": 1024,
+        "max_new_tokens": 160,
+        "rollout_tokens": 128,
+        "lora_rank": 8,
+        "gradient_accumulation": 4,
+        "num_generations": 2,
+        "budget": {
+          "train_limit": 32,
+          "eval_limit": 12,
+          "max_steps": 2
+        },
+        "revision": "7ae5576"
+      },
+      "seed": 3407,
+      "experiment": "sft-qlora",
+      "method": {
+        "objective": "sft",
+        "weights": "4bit",
+        "rate": 0.0002,
+        "parent": null
+      },
+      "training_data": "78389c25ad91906e000196d3dd82f9304c85add1757b0a71f36779ef8799d8e4",
+      "source": "synthetic",
+      "packages": {
+        "unsloth": "2026.12.8",
+        "unsloth_zoo": "2026.12.6",
+        "torch": "2.10.0+cu128",
+        "transformers": "5.5.0",
+        "trl": "0.29.0",
+        "peft": "0.22.0",
+        "bitsandbytes": "0.51.0",
+        "datasets": "4.8.5"
+      }
+    },
+    "train_records": 32,
+    "selected_questions": 32,
+    "filtered": {
+      "too_long": 0,
+      "no_rejected_answer": 0
+    },
+    "optimizer_steps": 2,
+    "trainable_parameters": 4399104,
+    "train_seconds": 27.598,
+    "peak_train_mib": 645.4,
+    "pipeline_seconds": 27.598,
+    "pipeline_peak_mib": 645.4,
+    "checkpoint_mib": 27.73,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+  }
+}
